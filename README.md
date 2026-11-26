@@ -2,4 +2,4 @@
 
 ## Hey 👋 I am Padam.
 
-I specialize in building scalable, efficient, and visually engaging digital products. From pixel-perfect frontends to robust backend systems, I deliver seamless, high-performance solutions.
+Passionate developer and problem-solver who enjoys turning complex requirements into clean, reliable, smooth software solutions – from Figma UI design to APIs, databases, and production deployment.
